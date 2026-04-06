@@ -49,3 +49,16 @@ The script will:
 - matplotlib
 - scikit-learn
 - pandas (listed in requirements but not used in code)
+
+- ## My Understanding
+In this project, I learned how KNN works by comparing a test digit with similar digits in the training dataset. The model does not explicitly learn patterns but classifies based on similarity using distance measures.
+
+## Observations
+- Accuracy is highest around k = 3 to 5
+- Larger k values reduce noise but may reduce accuracy
+- Some digits like 3 and 8 are sometimes misclassified due to similarity
+
+## Applications
+- Handwritten digit recognition (postal codes, bank cheques)
+- OCR systems
+- Document processing
